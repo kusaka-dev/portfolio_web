@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "figma-mcp-downloader": {
+      "source": "yuichiroharai/figma-mcp-downloader",
+      "sourceType": "github",
+      "computedHash": "8b658337f7a6a50bbcc0480ba1ee4a6a9775a3d84b34bf4501034a86695839e6"
+    }
+  }
+}

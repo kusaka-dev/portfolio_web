@@ -1,0 +1,102 @@
+@use '../../foundation/variables' as *;
+@use '../../foundation/mixins' as *;
+
+.p-privacy-policy {
+  padding: 30px 0 80px;
+  background-color: var(--color-bg);
+
+  @include mq-sp {
+    padding: 100px 0 60px;
+  }
+
+  &__inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px;
+
+    @include mq-sp {
+      padding: 0 20px;
+    }
+  }
+
+
+  &__section {
+    margin-bottom: 60px;
+
+    @include mq-sp {
+      margin-bottom: 48px;
+    }
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+
+    h2 {
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--color-black);
+      margin: 0 0 16px;
+      padding-bottom: 12px;
+      border-bottom: 2px solid var(--color-black);
+
+      @include mq-sp {
+        font-size: 20px;
+        margin: 0 0 12px;
+        padding-bottom: 8px;
+      }
+    }
+
+    p {
+      font-size: 16px;
+      line-height: 1.8;
+      color: var(--color-text-light);
+      margin: 0;
+
+      @include mq-sp {
+        font-size: 15px;
+      }
+
+      + p {
+        margin-top: 16px;
+
+        @include mq-sp {
+          margin-top: 12px;
+        }
+      }
+    }
+
+    ul {
+      margin: 16px 0 0;
+
+      @include mq-sp {
+        margin: 12px 0 0;
+      }
+
+      li {
+        position: relative;
+        padding-left: 24px;
+        font-size: 16px;
+        line-height: 1.8;
+        color: var(--color-text-light);
+        margin-bottom: 8px;
+
+        @include mq-sp {
+          padding-left: 20px;
+          font-size: 15px;
+          margin-bottom: 6px;
+        }
+
+        &::before {
+          content: '•';
+          position: absolute;
+          left: 0;
+          color: var(--color-black);
+        }
+
+        &:last-child {
+          margin-bottom: 0;
+        }
+      }
+    }
+  }
+}

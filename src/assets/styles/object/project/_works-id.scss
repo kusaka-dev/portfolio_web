@@ -1,0 +1,393 @@
+@use "../../foundation/variables" as *;
+@use "../../foundation/mixins" as *;
+
+/**
+ * Works詳細ページ
+ */
+
+.p-works-detail {
+  padding-top: 120px;
+  padding-bottom: 120px;
+  color: var(--color-black);
+
+  @include mq-sp {
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+
+  &__inner {
+    width: 100%;
+    padding: 0 60px;
+
+    @include mq-sp {
+      padding: 0 20px;
+    }
+  }
+
+  // ヘッダー
+  &__header {
+    margin-bottom: 40px;
+
+    @include mq-sp {
+      margin-bottom: 32px;
+    }
+
+    h2 {
+      font-size: 32px;
+      font-weight: bold;
+      line-height: 1.4;
+      margin: 0;
+
+      @include mq-sp {
+        font-size: 24px;
+      }
+    }
+  }
+
+  &__meta {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 16px;
+
+    time {
+      font-size: 14px;
+      color: var(--color-text-lighter);
+
+      @include mq-sp {
+        font-size: 13px;
+      }
+    }
+  }
+
+  &__label {
+    display: inline-block;
+    padding: 4px 16px;
+    background: var(--color-black);
+    color: var(--color-bg);
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 4px;
+
+    &--personal {
+      background: var(--color-text-light);
+      color: var(--color-bg);
+    }
+
+    @include mq-sp {
+      padding: 4px 12px;
+      font-size: 11px;
+    }
+  }
+
+  // メイン画像
+  &__main-image {
+    margin-bottom: 60px;
+    border-radius: 8px;
+    overflow: hidden;
+
+    img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    @include mq-sp {
+      margin-bottom: 40px;
+      border-radius: 4px;
+    }
+  }
+
+  // プロジェクト情報
+  &__info {
+    margin-bottom: 60px;
+
+    @include mq-sp {
+      margin-bottom: 40px;
+    }
+
+    h2 {
+      font-size: 24px;
+      font-weight: bold;
+      margin-bottom: 24px;
+
+      @include mq-sp {
+        font-size: 20px;
+        margin-bottom: 20px;
+      }
+    }
+
+    p {
+      font-size: 13px;
+      color: var(--color-text-lighter);
+      line-height: 1.8;
+
+      @include mq-sp {
+        font-size: 12px;
+      }
+    }
+  }
+
+  &__table {
+    background: var(--color-bg-gray);
+    border-radius: 8px;
+    padding: 32px;
+    margin-bottom: 16px;
+
+    @include mq-sp {
+      padding: 20px;
+      border-radius: 4px;
+    }
+  }
+
+  &__table-row {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    gap: 24px;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--color-border);
+
+    &:first-child {
+      padding-top: 0;
+    }
+
+    &:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    dt {
+      font-weight: bold;
+      font-size: 14px;
+      color: var(--color-text-lighter);
+    }
+
+    dd {
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.8;
+    }
+
+    a {
+      color: var(--color-black);
+      text-decoration: underline;
+      transition: opacity 0.3s ease;
+
+      &:hover {
+        opacity: 0.7;
+      }
+    }
+
+    @include mq-sp {
+      grid-template-columns: 1fr;
+      gap: 8px;
+      padding: 12px 0;
+
+      dt {
+        font-size: 13px;
+      }
+
+      dd {
+        font-size: 13px;
+      }
+    }
+  }
+
+  // 説明文
+  &__description {
+    margin-bottom: 60px;
+
+    h2 {
+      font-size: 24px;
+      font-weight: bold;
+      margin-bottom: 24px;
+
+      @include mq-sp {
+        font-size: 20px;
+        margin-bottom: 20px;
+      }
+    }
+
+    p {
+      font-size: 16px;
+      line-height: 2;
+      margin-bottom: 24px;
+
+      &:last-child {
+        margin-bottom: 0;
+      }
+
+      @include mq-sp {
+        font-size: 14px;
+        line-height: 1.9;
+        margin-bottom: 20px;
+      }
+    }
+
+    @include mq-sp {
+      margin-bottom: 40px;
+    }
+  }
+
+  // 追加画像
+  &__images {
+    margin-bottom: 60px;
+    display: grid;
+    gap: 24px;
+
+    @include mq-sp {
+      margin-bottom: 40px;
+      gap: 16px;
+    }
+  }
+
+  &__image {
+    border-radius: 8px;
+    overflow: hidden;
+
+    img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    @include mq-sp {
+      border-radius: 4px;
+    }
+  }
+
+  // 制作のポイント
+  &__points {
+    margin-bottom: 80px;
+
+    h2 {
+      font-size: 24px;
+      font-weight: bold;
+      margin-bottom: 24px;
+
+      @include mq-sp {
+        font-size: 20px;
+        margin-bottom: 20px;
+      }
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    li {
+      position: relative;
+      padding-left: 24px;
+      font-size: 16px;
+      line-height: 2;
+      margin-bottom: 12px;
+
+      &::before {
+        content: "・";
+        position: absolute;
+        left: 0;
+        color: var(--color-black);
+      }
+
+      &:last-child {
+        margin-bottom: 0;
+      }
+
+      @include mq-sp {
+        font-size: 14px;
+        line-height: 1.9;
+        margin-bottom: 10px;
+      }
+    }
+
+    @include mq-sp {
+      margin-bottom: 60px;
+    }
+  }
+
+  // ナビゲーション
+  &__nav {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    gap: 16px;
+    padding-top: 40px;
+    border-top: 1px solid var(--color-border);
+
+    @include mq-sp {
+      grid-template-columns: 1fr;
+      gap: 12px;
+      padding-top: 32px;
+    }
+  }
+
+  &__nav-prev,
+  &__nav-next,
+  &__nav-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: var(--color-bg-gray);
+    border-radius: 8px;
+    text-decoration: none;
+    color: var(--color-black);
+    transition: background 0.3s ease;
+    min-height: 80px;
+
+    &:hover {
+      background: var(--color-border);
+    }
+
+    @include mq-sp {
+      padding: 16px;
+      border-radius: 4px;
+      min-height: 60px;
+    }
+
+    span {
+      font-size: 12px;
+      color: var(--color-text-lighter);
+      margin-bottom: 8px;
+
+      @include mq-sp {
+        font-size: 11px;
+        margin-bottom: 6px;
+      }
+    }
+
+    p {
+      font-size: 14px;
+      font-weight: bold;
+      margin: 0;
+      text-align: center;
+
+      @include mq-sp {
+        font-size: 13px;
+      }
+    }
+  }
+
+  &__nav-list {
+    span {
+      margin-bottom: 0;
+      font-size: 14px;
+    }
+
+    @include mq-sp {
+      span {
+        font-size: 13px;
+      }
+    }
+  }
+
+  &__nav-prev {
+    justify-self: start;
+  }
+
+  &__nav-next {
+    justify-self: end;
+  }
+}

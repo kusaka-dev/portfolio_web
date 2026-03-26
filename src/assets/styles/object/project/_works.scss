@@ -1,0 +1,98 @@
+@use '../../foundation/variables' as *;
+@use '../../foundation/mixins' as *;
+
+.p-works {
+  &__inner {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  &__lists {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  &__list-item {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+
+    a {
+      padding: 12px 0;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      text-decoration: none;
+      transition: opacity 0.3s ease;
+
+      &:hover {
+        opacity: 0.7;
+      }
+
+      @include mq-tablet {
+        flex-wrap: wrap;
+        gap: 8px;
+        padding: calc(12 / #{$device_tab} * 100vw) 0;
+      }
+    }
+  }
+
+  &__label {
+    color: var(--color-bg);
+    font-size: 12px;
+    white-space: nowrap;
+    opacity: 0.7;
+  }
+
+  &__date {
+    font-family: var(--font-family-roboto);
+    font-size: 14px;
+    color: var(--color-bg);
+    opacity: 0.5;
+    white-space: nowrap;
+  }
+
+  &__title {
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--color-bg);
+    margin: 0;
+    flex: 1;
+
+    @include mq-tablet {
+      font-size: 16px;
+      flex-basis: 100%;
+    }
+  }
+
+  &__more {
+    margin-top: 40px;
+    text-align: center;
+
+    @include mq-sp {
+      margin-top: 32px;
+    }
+  }
+
+  &__more-link {
+    display: inline-block;
+    padding: 12px 32px;
+    font-size: 14px;
+    font-weight: bold;
+    color: var(--color-bg);
+    text-decoration: none;
+    border: 2px solid var(--color-bg);
+    border-radius: 4px;
+    transition: background 0.3s ease, color 0.3s ease;
+
+    &:hover {
+      background: var(--color-bg);
+      color: var(--color-black);
+    }
+
+    @include mq-sp {
+      padding: 10px 24px;
+      font-size: 13px;
+    }
+  }
+}

@@ -1,0 +1,84 @@
+<%- include('./components/_header.ejs', {
+  isSubPage: true
+}) %>
+
+<main>
+  <!-- WORKS LIST -->
+  <section class="p-works-list">
+    <div class="p-works-list__inner">
+
+      <!-- Breadcrumb -->
+      <%- include('./components/_breadcrumb.ejs', {
+        items: [
+          { text: 'HOME', url: '/' },
+          { text: 'WORKS' }
+        ]
+      }) %>
+
+      <!-- Page Title -->
+      <%- include('./components/_page-title.ejs', {
+        title: 'WORKS'
+      }) %>
+
+      <!-- Works List -->
+      <ul class="p-works-list__items">
+        <li class="p-works-list__item js-fadeinTarget">
+          <a href="/works-id/">
+            <div class="p-works-list__item-image">
+              <img src="https://placehold.jp/600x400.png" alt="コーポレートサイト制作">
+            </div>
+            <div class="p-works-list__item-content">
+              <div class="p-works-list__item-meta">
+                <span class="p-works-list__item-label">実案件</span>
+                <time>2024.03</time>
+              </div>
+              <h2>コーポレートサイト制作</h2>
+              <p>
+                企業のブランドイメージを表現するコーポレートサイトの制作を担当しました。
+              </p>
+            </div>
+          </a>
+        </li>
+
+        <li class="p-works-list__item js-fadeinTarget">
+          <a href="/works-id/">
+            <div class="p-works-list__item-image">
+              <img src="https://placehold.jp/600x400.png" alt="ポートフォリオサイト">
+            </div>
+            <div class="p-works-list__item-content">
+              <div class="p-works-list__item-meta">
+                <span class="p-works-list__item-label p-works-list__item-label--personal">自主制作</span>
+                <time>2024.02</time>
+              </div>
+              <h2>ポートフォリオサイト</h2>
+              <p>
+                自身のスキルや実績を紹介するポートフォリオサイトを自主制作しました。
+              </p>
+            </div>
+          </a>
+        </li>
+
+        <li class="p-works-list__item js-fadeinTarget">
+          <a href="/works-id/">
+            <div class="p-works-list__item-image">
+              <img src="https://placehold.jp/600x400.png" alt="LP制作">
+            </div>
+            <div class="p-works-list__item-content">
+              <div class="p-works-list__item-meta">
+                <span class="p-works-list__item-label">実案件</span>
+                <time>2024.01</time>
+              </div>
+              <h2>LP制作</h2>
+              <p>
+                新商品のプロモーション用ランディングページの制作を担当しました。
+              </p>
+            </div>
+          </a>
+        </li>
+      </ul>
+
+    </div>
+  </section>
+</main>
+
+<%- include('./components/_footer.ejs') %>

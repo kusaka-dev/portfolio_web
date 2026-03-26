@@ -1,0 +1,141 @@
+@use "../../foundation/variables" as *;
+@use "../../foundation/mixins" as *;
+
+/**
+ * Works一覧ページ
+ */
+
+.p-works-list {
+  padding-top: 120px;
+  padding-bottom: 120px;
+  color: var(--color-black);
+
+  @include mq-sp {
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+
+  &__inner {
+    width: 100%;
+    padding: 0 60px;
+
+    @include mq-sp {
+      padding: 0 20px;
+    }
+  }
+
+
+  // リスト
+  &__items {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 40px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    @include mq-sp {
+      grid-template-columns: 1fr;
+      gap: 32px;
+    }
+  }
+
+  &__item {
+    a {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      transition: transform 0.3s ease, opacity 0.3s ease;
+
+      &:hover {
+        transform: translateY(-8px);
+        opacity: 0.9;
+      }
+    }
+  }
+
+  &__item-image {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    overflow: hidden;
+    border-radius: 8px;
+    margin-bottom: 16px;
+    background: var(--color-bg-gray);
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    @include mq-sp {
+      border-radius: 4px;
+      margin-bottom: 12px;
+    }
+  }
+
+  &__item-content {
+    padding: 0 4px;
+
+    h2 {
+      font-size: 20px;
+      font-weight: bold;
+      line-height: 1.4;
+      margin: 0 0 12px 0;
+
+      @include mq-sp {
+        font-size: 18px;
+        margin-bottom: 8px;
+      }
+    }
+
+    p {
+      font-size: 14px;
+      line-height: 1.8;
+      color: var(--color-text-lighter);
+      margin: 0;
+
+      @include mq-sp {
+        font-size: 13px;
+        line-height: 1.7;
+      }
+    }
+  }
+
+  &__item-meta {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+
+    time {
+      font-size: 13px;
+      color: var(--color-text-lighter);
+
+      @include mq-sp {
+        font-size: 12px;
+      }
+    }
+  }
+
+  &__item-label {
+    display: inline-block;
+    padding: 4px 12px;
+    background: var(--color-black);
+    color: var(--color-bg);
+    font-size: 11px;
+    font-weight: bold;
+    border-radius: 4px;
+
+    &--personal {
+      background: var(--color-text-light);
+      color: var(--color-bg);
+    }
+
+    @include mq-sp {
+      padding: 3px 10px;
+      font-size: 10px;
+    }
+  }
+}

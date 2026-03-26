@@ -1,0 +1,49 @@
+@use "../../foundation/variables" as *;
+@use "../../foundation/mixins" as *;
+
+.c-breadcrumb {
+  margin-bottom: 40px;
+
+  ul {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  li {
+    position: relative;
+    font-size: 14px;
+    color: var(--color-text-lighter);
+
+    &:not(:last-child)::after {
+      content: ">";
+      margin-left: 12px;
+      color: var(--color-text-lighter);
+    }
+
+    &:last-child {
+      color: var(--color-white);
+    }
+  }
+
+  a {
+    color: var(--color-text-lighter);
+    text-decoration: none;
+    transition: color 0.3s ease;
+
+    &:hover {
+      color: var(--color-white);
+    }
+  }
+
+  @include mq-sp {
+    margin-bottom: 24px;
+
+    li {
+      font-size: 12px;
+    }
+  }
+}

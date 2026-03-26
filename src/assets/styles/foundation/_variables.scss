@@ -1,0 +1,34 @@
+/**
+ * SCSS変数
+ * プロジェクト全体で使用する変数を定義
+ */
+
+// CSS変数（カスタムプロパティ）
+:root {
+  // カラー
+  --color-text-light: #666;
+  --color-text-lighter: #999;
+  --color-bg: #fff;
+  --color-bg-gray: #f5f5f5;
+  --color-border: #ccc;
+  --color-black: #000;
+  --color-error: #e74c3c;
+  --color-white-transparent: rgba(255, 255, 255, 0.2);
+
+  // フォント
+  --font-family-base: 'Noto Sans JP', sans-serif;
+  --font-family-roboto: 'Roboto', sans-serif;
+
+  // z-index
+  --z-index-behind: -1;
+  --z-index-base: 0;
+  --z-index-front: 1;
+}
+// デバイスサイズ
+$device_pc: 1920;
+$device_tab: 1024;
+$device_sp: 390;
+
+// ブレークポイント
+$breakpoint-tablet: 1024px;
+$breakpoint-mobile: 769px;

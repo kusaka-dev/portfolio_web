@@ -1,0 +1,15 @@
+<%- include('components/_header.ejs', {
+  isSubPage: true
+}) %>
+
+<main class="p-404">
+  <video class="p-404__video-bg" autoplay muted loop playsinline>
+    <source src="/assets/video/bg_404.mp4" type="video/mp4">
+  </video>
+  <div class="p-404__inner">
+    <h1 class="p-404__title" id="js-404-title">404 PAGE<br>NOT FOUND</h1>
+    <a href="/" class="p-404__button">トップページへ戻る</a>
+  </div>
+</main>
+
+<%- include('components/_footer.ejs') %>

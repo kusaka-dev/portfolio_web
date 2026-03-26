@@ -1,0 +1,126 @@
+@use '../../foundation/variables' as *;
+@use '../../foundation/mixins' as *;
+
+.p-contact {
+  &__inner {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  &__form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+
+    @include mq-tablet {
+      gap: 0;
+      padding-right: 20px;
+    }
+  }
+
+  &__form-group {
+    display: grid;
+    grid-template-columns: 194px 1fr;
+    align-items: start;
+    gap: 0;
+    border-bottom: 1px solid var(--color-border);
+    padding: 18px 0;
+
+    @include mq-tablet {
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    &:first-child {
+      border-top: 1px solid var(--color-border);
+    }
+
+    label {
+      font-family: var(--font-family-roboto);
+      padding-top: 11px;
+
+      @include mq-tablet {
+        margin-top: 0;
+      }
+
+      @include mq-sp {
+        font-size: 10px;
+      }
+    }
+
+    span {
+      font-size: 10px;
+      font-weight: 500;
+      color: var(--color-error);
+      margin-left: 6px;
+
+      @include mq-sp {
+        font-size: 8px;
+      }
+    }
+
+    input,
+    textarea {
+      font-family: var(--font-family-roboto);
+      background-color: var(--color-bg-gray);
+      border: none;
+      padding: 6px 20px;
+      max-width: 830px;
+      width: 100%;
+      outline: none;
+
+      &::placeholder {
+        color: var(--color-text-lighter);
+      }
+
+      @include mq-sp {
+        font-size: 10px;
+        padding: 3px 10px;
+      }
+    }
+
+    input {
+      height: 55px;
+
+      @include mq-sp {
+        height: 25px;
+      }
+    }
+
+    textarea {
+      height: 240px;
+      resize: vertical;
+
+      @include mq-sp {
+        height: 120px;
+      }
+    }
+  }
+
+  &__form-submit {
+    display: flex;
+    justify-content: center;
+    margin-top: 52px;
+
+    button {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-weight: 700;
+      letter-spacing: 0.48px;
+      color: var(--color-bg);
+      background-color: var(--color-black);
+      border: none;
+      border-radius: 30px;
+      height: 60px;
+      width: 170px;
+      cursor: pointer;
+      transition: opacity 0.3s ease;
+
+      &:hover {
+        opacity: 0.7;
+      }
+    }
+  }
+}

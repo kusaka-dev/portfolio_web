@@ -1,0 +1,23 @@
+@use "../foundation/variables" as *;
+@use "../foundation/mixins" as *;
+
+.l-section {
+  padding-inline: min(calc(100 / #{$device_pc} * 100vw), 100px);
+  padding-top: min(calc(150 / #{$device_pc} * 100vw), 150px);
+  padding-bottom: min(calc(150 / #{$device_pc} * 100vw), 150px);
+
+  @include mq-sp {
+    padding-inline: 20px 0;
+    padding-block: 100px;
+  }
+
+  &__inner {
+    max-width: min(calc(1024 / #{$device_pc} * 100vw), 1400px);
+    width: 100%;
+    margin-left: auto;
+
+    @include mq-sp {
+      max-width: 100%;
+    }
+  }
+}

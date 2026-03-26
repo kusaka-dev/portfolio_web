@@ -1,0 +1,265 @@
+<%- include('components/_header.ejs') %>
+
+<main>
+  <div class="p-page-bg"></div>
+
+  <section class="p-mainvisual l-section">
+    <div class="l-section__inner">
+
+      <img src="./public/assets/images/top/logo.svg" alt="">
+      <h1 id="js-mainvisual-title">あなたのデザインを、<br />最高の形で。</h1>
+      <p id="js-mainvisual-description">
+        デザイナーの意図を深く理解し、<br />
+        ピクセルパーフェクトな実装で応える。<br />
+        信頼できるコーディングパートナーとして。
+      </p>
+    </div>
+  </section>
+
+  <!-- STRENGTH -->
+  <section class="p-strength l-section">
+    <div class="l-section__inner p-strength__inner">
+      <%- include('components/_section-title.ejs', {
+        id: 'strength',
+        enTitle: 'STRENGTH',
+        jaTitle: '強み・スキル',
+        color: 'white'
+      }) %>
+      <ul class="p-strength__lists">
+        <li class="p-strength__list-item js-fadeinTarget">
+          <div class="p-strength__list-icon">
+            <img src="./public/assets/images/top/pic_monitor.webp" alt="" />
+          </div>
+          <img src="./public/assets/images/top/line-dashed.svg" alt="" />
+          <div class="p-strength__list-content">
+            <h3>セマンティックなHTML設計</h3>
+            <p>
+              意味のあるマークアップとアクセシビリティを重視したHTML構造を構築。SEOとユーザビリティを両立させながら、メンテナンス性の高い実装を実現します。
+            </p>
+          </div>
+        </li>
+        <li class="p-strength__list-item js-fadeinTarget">
+          <div class="p-strength__list-icon">
+            <img src="./public/assets/images/top/pic_coding.webp" alt="" />
+          </div>
+          <img src="./public/assets/images/top/line-dashed.svg" alt="" />
+          <div class="p-strength__list-content">
+            <h3>インタラクティブアニメーション</h3>
+            <p>
+              GSAPやCSS Animationを駆使し、ユーザー体験を高める滑らかなアニメーションを実装。視覚的な魅力とパフォーマンスのバランスを追求した動きで、サイトに生命を吹き込みます。
+            </p>
+          </div>
+        </li>
+        <li class="p-strength__list-item js-fadeinTarget">
+          <div class="p-strength__list-icon">
+            <img src="./public/assets/images/top/pic_cms.webp" alt="" />
+          </div>
+          <img src="./public/assets/images/top/line-dashed.svg" alt="" />
+          <div class="p-strength__list-content">
+            <h3>WordPress開発・カスタマイズ</h3>
+            <p>
+              カスタムテーマ・プラグイン開発からブロックエディタ拡張まで幅広く対応。クライアントの運用スタイルに合わせた柔軟なCMS構築で、更新しやすいサイト運営をサポートします。
+            </p>
+          </div>
+        </li>
+        <li class="p-strength__list-item js-fadeinTarget">
+          <div class="p-strength__list-icon">
+            <img src="./public/assets/images/top/pic_cloud-service.webp" alt="" />
+          </div>
+          <img src="./public/assets/images/top/line-dashed.svg" alt="" />
+          <div class="p-strength__list-content">
+            <h3>クラウドインフラの知見</h3>
+            <p>
+              AWS認定資格12種を保有し、インフラからフロントエンドまでの全体像を理解。セキュリティやパフォーマンスを考慮した設計で、スケーラブルなWebアプリケーション構築に貢献します。<br />
+              <a href="https://www.credly.com/users/ryuya-kusaka" target="_blank" rel="noopener noreferrer">認定資格を確認 →</a>
+            </p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section class="p-works l-section">
+    <div class="l-section__inner p-works__inner">
+      <%- include('components/_section-title.ejs', {
+        id: 'works',
+        enTitle: 'WORKS',
+        jaTitle: '実績',
+        color: 'white'
+      }) %>
+      <ul class="p-works__lists">
+        <li class="p-works__list-item js-fadeinTarget">
+          <a href="/works-id/">
+            <span class="p-works__label">実案件</span>
+            <time class="p-works__date">2024.03</time>
+            <h3 class="p-works__title">コーポレートサイト制作</h3>
+          </a>
+        </li>
+        <li class="p-works__list-item js-fadeinTarget">
+          <a href="/works-id/">
+            <span class="p-works__label p-works__label--personal">自主制作</span>
+            <time class="p-works__date">2024.02</time>
+            <h3 class="p-works__title">ポートフォリオサイト</h3>
+          </a>
+        </li>
+        <li class="p-works__list-item js-fadeinTarget">
+          <a href="/works-id/">
+            <span class="p-works__label">実案件</span>
+            <time class="p-works__date">2024.01</time>
+            <h3 class="p-works__title">LP制作</h3>
+          </a>
+        </li>
+      </ul>
+      <div class="p-works__more">
+        <a href="/works/" class="p-works__more-link">VIEW MORE →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FLOW -->
+  <section class="p-flow l-section">
+    <div class="l-section__inner p-flow__inner">
+      <%- include('components/_section-title.ejs', {
+        id: 'flow',
+        enTitle: 'FLOW',
+        jaTitle: '制作の流れ',
+        color: 'white'
+      }) %>
+      <ul class="p-flow__lists">
+        <li class="p-flow__list-item">
+          <div class="p-flow__list-icon">
+            <img src="./public/assets/images/top/ico_e-mail.webp" alt="" />
+          </div>
+          <p>お問い合わせ</p>
+        </li>
+        <li class="p-flow__list-item">
+          <div class="p-flow__list-icon">
+            <img src="./public/assets/images/top/ico_paper.webp" alt="" />
+          </div>
+          <p>要件確認・お見積り</p>
+        </li>
+        <li class="p-flow__list-item">
+          <div class="p-flow__list-icon">
+            <img src="./public/assets/images/top/ico_pen.webp" alt="" />
+          </div>
+          <p>実装開始</p>
+        </li>
+        <li class="p-flow__list-item">
+          <div class="p-flow__list-icon">
+            <img src="./public/assets/images/top/ico_gear.webp" alt="" />
+          </div>
+          <p>ご確認・修正対応</p>
+        </li>
+        <li class="p-flow__list-item">
+          <div class="p-flow__list-icon">
+            <img src="./public/assets/images/top/ico_bell.webp" alt="" />
+          </div>
+          <p>納品</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PRICE -->
+  <section class="p-price l-section">
+    <div class="l-section__inner p-price__inner">
+      <%- include('components/_section-title.ejs', {
+        id: 'price',
+        enTitle: 'PRICE',
+        jaTitle: '価格',
+        color: 'black'
+      }) %>
+      <div class="p-price__content">
+        <div class="p-price__tables js-fadeinTarget">
+          <div class="p-price__table">
+            <dl>
+              <div class="p-price__list-item">
+                <dt>HTMLコーディング</dt>
+                <dd>5,000円〜</dd>
+              </div>
+              <div class="p-price__list-item">
+                <dt>既存サイト 修正</dt>
+                <dd>3,000円〜</dd>
+              </div>
+            </dl>
+          </div>
+          <div class="p-price__table">
+            <dl>
+              <div class="p-price__list-item">
+                <dt>WordPress テーマ開発</dt>
+                <dd>50,000円〜</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+        <p class="p-price__note js-fadeinTarget">※上記は目安価格です。案件の詳細をヒアリングした上で、正式なお見積もりをご提示いたします。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="p-about l-section">
+    <div class="l-section__inner p-about__inner">
+      <%- include('components/_section-title.ejs', {
+        id: 'about',
+        enTitle: 'ABOUT',
+        jaTitle: '自分について',
+        color: 'black'
+      }) %>
+      <div class="p-about__content">
+        <div class="p-about__image js-fadeinTarget">
+          <img src="./public/assets/images/top/pic_about.webp" alt="作業風景">
+        </div>
+        <div class="p-about__profile">
+          <div class="p-about__name js-fadeinTarget">
+            <h3>日下 瑠也</h3>
+            <p>KUSAKA RYUYA</p>
+          </div>
+          <div class="p-about__description">
+            <p class="js-fadeinTarget">
+              現役のITエンジニアとして社内SEに従事しながら、副業でWeb制作を行っています。デザインの意図を正確に汲み取り、アクセシビリティとパフォーマンスを意識した丁寧なコーディングを強みとしています。HTML/CSSコーディングからWordPress構築、GSAPを用いたアニメーション実装まで幅広く対応可能です。
+            </p>
+            <p class="js-fadeinTarget">
+              AWS認定資格を多数保有しており、インフラの基礎知識も踏まえた提案が可能です。クライアントの目的や課題に寄り添い、安心して任せていただけるパートナーとして、誠実かつ柔軟に対応いたします。
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="p-contact l-section">
+    <div class="l-section__inner p-contact__inner">
+      <%- include('components/_section-title.ejs', {
+        id: 'contact',
+        enTitle: 'CONTACT',
+        jaTitle: 'お問い合わせ',
+        color: 'black'
+      }) %>
+      <form class="p-contact__form js-fadeinTarget">
+        <div class="p-contact__form-group">
+          <label for="name">お名前<span>必須</span></label>
+          <input type="text" id="name" name="name" required />
+        </div>
+        <div class="p-contact__form-group">
+          <label for="company">会社名</label>
+          <input type="text" id="company" name="company" />
+        </div>
+        <div class="p-contact__form-group">
+          <label for="email">メールアドレス<span>必須</span></label>
+          <input type="email" id="email" name="email" required />
+        </div>
+        <div class="p-contact__form-group">
+          <label for="message">お問い合わせ内容<span>必須</span></label>
+          <textarea id="message" name="message" rows="8" required></textarea>
+        </div>
+        <div class="p-contact__form-submit">
+          <button type="submit">送信する</button>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+<%- include('components/_footer.ejs') %>

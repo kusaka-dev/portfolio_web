@@ -1,0 +1,106 @@
+<%- include('./components/_header.ejs', {
+  isSubPage: true
+}) %>
+
+<main class="p-privacy-policy">
+  <div class="p-privacy-policy__inner">
+
+    <!-- Breadcrumb -->
+    <%- include('components/_breadcrumb.ejs', {
+      items: [
+        { text: 'HOME', url: '/' },
+        { text: 'PRIVACY POLICY' }
+      ]
+    }) %>
+
+    <!-- Page Title -->
+    <%- include('components/_page-title.ejs', {
+      title: 'PRIVACY POLICY'
+    }) %>
+
+    <div class="p-privacy-policy__content">
+      <section class="p-privacy-policy__section">
+        <h2>個人情報の取り扱いについて</h2>
+        <p>
+          当サイトでは、お客様からお預かりする個人情報の重要性を強く認識し、個人情報の保護に関する法律、その他の関係法令を遵守すると共に、以下に定めるプライバシーポリシーに従って、個人情報を適切に取り扱います。
+        </p>
+      </section>
+
+      <section class="p-privacy-policy__section">
+        <h2>個人情報の定義</h2>
+        <p>
+          本プライバシーポリシーにおいて、個人情報とは生存する個人に関する情報であって、氏名、生年月日、住所、電話番号、メールアドレスその他の記述等により特定の個人を識別できるものをいいます。
+        </p>
+      </section>
+
+      <section class="p-privacy-policy__section">
+        <h2>個人情報の収集</h2>
+        <p>
+          当サイトでは、お問い合わせフォームを通じて、お名前、メールアドレス等の個人情報をご提供いただく場合があります。これらの情報は、お問い合わせへの回答や必要な情報を提供する目的でのみ使用いたします。
+        </p>
+      </section>
+
+      <section class="p-privacy-policy__section">
+        <h2>個人情報の利用目的</h2>
+        <p>
+          収集した個人情報は、以下の目的で利用いたします。
+        </p>
+        <ul>
+          <li>お問い合わせへの回答のため</li>
+          <li>サービスや商品に関する情報提供のため</li>
+          <li>当サイトの運営、改善、開発のため</li>
+          <li>その他、上記利用目的に付随する目的のため</li>
+        </ul>
+      </section>
+
+      <section class="p-privacy-policy__section">
+        <h2>個人情報の第三者提供</h2>
+        <p>
+          当サイトは、以下の場合を除き、お客様の個人情報を第三者に提供することはありません。
+        </p>
+        <ul>
+          <li>お客様の同意がある場合</li>
+          <li>法令に基づく場合</li>
+          <li>人の生命、身体または財産の保護のために必要がある場合</li>
+        </ul>
+      </section>
+
+      <section class="p-privacy-policy__section">
+        <h2>個人情報の管理</h2>
+        <p>
+          お客様からお預かりした個人情報は、不正アクセス、紛失、破壊、改ざん、漏洩などを防止するため、適切なセキュリティ対策を実施し、厳重に管理いたします。
+        </p>
+      </section>
+
+      <section class="p-privacy-policy__section">
+        <h2>Cookieの使用について</h2>
+        <p>
+          当サイトでは、サービスの向上を目的として、Cookieを使用する場合があります。Cookieとは、Webサイトを訪問した際にブラウザに保存される小さなテキストファイルです。ブラウザの設定により、Cookieの受け取りを拒否することも可能です。
+        </p>
+      </section>
+
+      <section class="p-privacy-policy__section">
+        <h2>アクセス解析ツールについて</h2>
+        <p>
+          当サイトでは、Googleアナリティクス等のアクセス解析ツールを使用しています。これらのツールはトラフィックデータの収集のためにCookieを使用しています。このデータは匿名で収集されており、個人を特定するものではありません。
+        </p>
+      </section>
+
+      <section class="p-privacy-policy__section">
+        <h2>プライバシーポリシーの変更</h2>
+        <p>
+          当サイトは、法令の変更等に伴い、本プライバシーポリシーを予告なく変更する場合があります。変更後のプライバシーポリシーは、当サイトに掲載した時点で効力を生じるものとします。
+        </p>
+      </section>
+
+      <section class="p-privacy-policy__section">
+        <h2>お問い合わせ</h2>
+        <p>
+          本プライバシーポリシーに関するお問い合わせは、お問い合わせフォームよりご連絡ください。
+        </p>
+      </section>
+    </div>
+  </div>
+</main>
+
+<%- include('components/_footer.ejs') %>

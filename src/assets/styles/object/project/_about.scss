@@ -1,0 +1,87 @@
+@use '../../foundation/variables' as *;
+@use '../../foundation/mixins' as *;
+
+.p-about {
+  &__inner {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+  }
+
+  &__image {
+    width: 100%;
+    aspect-ratio: 1240 500;
+
+    img {
+      width: 100%;
+      height: auto;
+    }
+  }
+
+  &__profile {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+
+    @include mq-sp {
+      gap: 25px;
+      padding-right: 20px;
+    }
+  }
+
+  &__name {
+    display: flex;
+    align-items: baseline;
+    gap: 20px;
+
+    @include mq-sp {
+      gap: 25px;
+    }
+
+    h3 {
+      font-family: var(--font-family-roboto);
+      font-weight: 700;
+      font-size: 40px;
+      line-height: 1.25;
+
+      @include mq-sp {
+        font-size: 20px;
+      }
+    }
+
+    p {
+      font-family: var(--font-family-roboto);
+      font-weight: 800;
+      font-size: 20px;
+
+      @include mq-sp {
+        font-size: 10px;
+      }
+    }
+  }
+
+  &__description {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+
+    @include mq-sp {
+      gap: 25px;
+    }
+
+    p {
+      font-family: var(--font-family-roboto);
+      font-size: 20px;
+
+      @include mq-sp {
+        font-size: 10px;
+      }
+    }
+  }
+}

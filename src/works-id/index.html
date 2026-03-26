@@ -1,0 +1,100 @@
+<%- include('./components/_header.ejs', {
+  isSubPage: true
+}) %>
+
+<main>
+  <!-- WORKS DETAIL -->
+  <section class="p-works-detail">
+    <div class="p-works-detail__inner">
+
+      <!-- Breadcrumb -->
+      <%- include('./components/_breadcrumb.ejs', {
+        items: [
+          { text: 'HOME', url: '/' },
+          { text: 'WORKS', url: '/works/' },
+          { text: 'コーポレートサイト制作' }
+        ]
+      }) %>
+
+      <!-- Page Title -->
+      <%- include('./components/_page-title.ejs', {
+        title: 'WORKS'
+      }) %>
+
+      <!-- Main Image -->
+      <div class="p-works-detail__main-image js-fadeinTarget">
+        <img src="https://placehold.jp/1200x630.png" alt="コーポレートサイト制作のメインビジュアル">
+      </div>
+
+      <!-- Article Header -->
+      <header class="p-works-detail__header js-fadeinTarget">
+        <div class="p-works-detail__meta">
+          <span class="p-works-detail__label">実案件</span>
+          <time>2024.03</time>
+        </div>
+        <h2>コーポレートサイト制作</h2>
+      </header>
+
+      <!-- Project Info Table -->
+      <div class="p-works-detail__info js-fadeinTarget">
+        <h2>プロジェクト概要</h2>
+        <dl class="p-works-detail__table">
+          <div class="p-works-detail__table-row">
+            <dt>クライアント</dt>
+            <dd>非公開 ※守秘義務のため</dd>
+          </div>
+          <div class="p-works-detail__table-row">
+            <dt>公開日</dt>
+            <dd>2024年3月</dd>
+          </div>
+          <div class="p-works-detail__table-row">
+            <dt>カテゴリ</dt>
+            <dd>コーポレートサイト</dd>
+          </div>
+          <div class="p-works-detail__table-row">
+            <dt>担当範囲</dt>
+            <dd>HTML/CSSコーディング、レスポンシブ対応、WordPress構築</dd>
+          </div>
+          <div class="p-works-detail__table-row">
+            <dt>使用技術</dt>
+            <dd>HTML5, CSS3(SCSS), JavaScript, WordPress, PHP</dd>
+          </div>
+          <div class="p-works-detail__table-row">
+            <dt>URL</dt>
+            <dd>非公開 ※守秘義務のため</dd>
+          </div>
+        </dl>
+        <p>※実案件のため、クライアント名およびサイトURLは守秘義務により非公開としております。</p>
+      </div>
+
+      <!-- Description -->
+      <div class="p-works-detail__description js-fadeinTarget">
+        <h2>プロジェクト詳細</h2>
+        <p>
+          企業のブランドイメージを表現するコーポレートサイトの制作を担当しました。デザインカンプを基に、ピクセルパーフェクトなコーディングを実施。全ページでレスポンシブ対応を行い、スマートフォンからデスクトップまであらゆるデバイスで最適な表示を実現しました。
+        </p>
+        <p>
+          また、クライアント側での更新作業を容易にするため、WordPressによるCMS構築を実施。カスタム投稿タイプやカスタムフィールドを活用し、柔軟なコンテンツ管理を可能にしました。
+        </p>
+      </div>
+
+      <!-- Navigation -->
+      <nav class="p-works-detail__nav">
+        <a href="/works/work-03.html" class="p-works-detail__nav-prev">
+          <span>← PREV</span>
+          <p>LP制作</p>
+        </a>
+        <a href="/#works" class="p-works-detail__nav-list">
+          <span>一覧へ戻る</span>
+        </a>
+        <a href="/works/work-02.html" class="p-works-detail__nav-next">
+          <span>NEXT →</span>
+          <p>ポートフォリオサイト</p>
+        </a>
+      </nav>
+
+    </div>
+  </section>
+</main>
+
+<%- include('./components/_footer.ejs') %>

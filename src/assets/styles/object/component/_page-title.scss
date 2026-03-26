@@ -1,0 +1,22 @@
+@use "../../foundation/variables" as *;
+@use "../../foundation/mixins" as *;
+
+.c-page-title {
+  margin-bottom: 60px;
+
+  @include mq-sp {
+    margin-bottom: 40px;
+  }
+
+  &__text {
+    font-size: 80px;
+    font-weight: bold;
+    line-height: 1.2;
+    margin: 0;
+    letter-spacing: 0.02em;
+
+    @include mq-sp {
+      font-size: 48px;
+    }
+  }
+}

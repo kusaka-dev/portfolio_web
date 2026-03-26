@@ -1,0 +1,13 @@
+<nav class="c-breadcrumb">
+  <ul>
+    <% items.forEach((item, index) => { %>
+      <li>
+        <% if (item.url) { %>
+          <a href="<%= item.url %>"><%= item.text %></a>
+        <% } else { %>
+          <%= item.text %>
+        <% } %>
+      </li>
+    <% }) %>
+  </ul>
+</nav>

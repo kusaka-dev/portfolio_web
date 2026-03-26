@@ -1,0 +1,42 @@
+@use '../../foundation/variables' as *;
+@use '../../foundation/mixins' as *;
+
+.c-section-title {
+  &__en {
+    font-family: var(--font-family-roboto);
+    font-weight: 300;
+    font-size: clamp(60px, calc(80 / #{$device_pc} * 100vw), 80px);
+    line-height: 1.43;
+
+    @include mq-sp {
+      font-size: 40px;
+    }
+  }
+
+  &__ja {
+    font-weight: 400;
+    margin-top: calc(-13 / #{$device_pc} * 100vw);
+
+    @include mq-sp {
+      font-size: 8px;
+    }
+  }
+
+  &--white {
+    border-top: 1px solid var(--color-bg);
+
+    .c-section-title__en,
+    .c-section-title__ja {
+      color: var(--color-bg);
+    }
+  }
+
+  &--black {
+    border-top: 1px solid var(--color-black);
+
+    .c-section-title__en,
+    .c-section-title__ja {
+      color: var(--color-black);
+    }
+  }
+}

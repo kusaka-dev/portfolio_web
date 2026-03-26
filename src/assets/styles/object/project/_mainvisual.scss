@@ -1,0 +1,44 @@
+@use '../../foundation/variables' as *;
+@use '../../foundation/mixins' as *;
+
+.p-mainvisual {
+  width: 100%;
+  color: var(--color-bg);
+
+  @include mq-sp {
+    padding-inline: calc(50 / #{$device_sp} * 100vw);
+    padding-block: 120px 30px;
+  }
+
+  img {
+    display: none;
+
+    @include mq-sp {
+      display: block;
+      width: calc(214 / #{$device_sp} * 100vw);
+      margin-bottom: 30px;
+    }
+  }
+
+  h1 {
+    font-size: clamp(50px, calc(58 / #{$device_pc} * 100vw), 58px);
+    margin-bottom: 38px;
+
+    @include mq-tablet {
+      font-size: clamp(40px, calc(50 / #{$device_pc} * 100vw), 50px);
+    }
+
+    @include mq-sp {
+      font-size: calc(29 / #{$device_sp} * 100vw);
+      margin-bottom: calc(16.5 / #{$device_sp} * 100vw);
+    }
+  }
+
+  p {
+    font-size: 14px;
+
+    @include mq-sp {
+      font-size: calc(10 / #{$device_sp} * 100vw);
+    }
+  }
+}
